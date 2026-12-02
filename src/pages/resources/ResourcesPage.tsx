@@ -122,35 +122,6 @@ export const ResourcesPage: React.FC = () => {
       {/* 2. Main Content Area */}
       <section className="w-full py-12 sm:py-16 bg-white font-body">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-8 xl:px-12">
-          {/* Explore by Resource Type */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2.5 mb-8">
-            {[
-              { label: 'Blog', href: '/blog' },
-              { label: 'Case Studies', href: '/customers' },
-              { label: 'Guides', href: '/guides' },
-              { label: 'Benchmarks', href: '/benchmarks' },
-              { label: 'Comparisons', href: '/comparisons' },
-              { label: 'Webinars', href: '/events' },
-              { label: 'Changelog', href: '/changelog' },
-              { label: 'Glossary', href: '/glossary' },
-            ].map((hubLink) => {
-              const active = pathname === hubLink.href;
-              return (
-                <Link
-                  key={hubLink.href}
-                  to={hubLink.href}
-                  className={`px-3 py-2.5 rounded-xl border text-center text-xs font-semibold transition-all ${
-                    active
-                      ? 'bg-[#BC3908] text-white border-[#BC3908] shadow-xs'
-                      : 'bg-[#F6EFE2]/70 text-[#220901] border-[#EADBC6] hover:border-[#BC3908]/50 hover:bg-[#F6EFE2]'
-                  }`}
-                >
-                  {hubLink.label}
-                </Link>
-              );
-            })}
-          </div>
-
           {/* Search Bar & Tag Filter Controls */}
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-10 pb-6 border-b border-[#EADBC6]">
             <div className="relative w-full lg:max-w-md">
